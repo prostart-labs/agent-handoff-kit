@@ -82,7 +82,7 @@ Handoff bom não é largar a tarefa na casa dos outros.
 
 ## Testado
 
-Antes de publicar, este kit foi testado entre duas IAs. Uma escreveu [este handoff](examples/2026-12-21-readme-pt-br-test.md) e parou. Uma IA nova, sem acesso à primeira conversa, leu o `AGENTS.md`, achou o handoff sozinha e terminou a tarefa em menos de um minuto, sem fazer nenhuma pergunta.
+Antes de publicar, este kit foi testado entre duas IAs. Uma escreveu [este handoff](examples/2026-12-21-handoff-portuguese-readme.md) e parou. Uma IA nova, sem acesso à primeira conversa, leu o `AGENTS.md`, achou o handoff sozinha e terminou a tarefa em menos de um minuto, sem fazer nenhuma pergunta.
 
 O teste também mostrou três falhas, já corrigidas: a IA confere pra quem é o handoff, passa o que ficou pronto pra "O que já foi feito" e cola a prova de verdade em vez de "tudo OK".
 

@@ -82,7 +82,7 @@ It is context, an owner, and a definition of done, in one well-written file.
 
 ## Tested
 
-Before publishing, this kit was tested between two agents. One wrote [this handoff](examples/2026-12-21-readme-pt-br-test.md) and stopped. A fresh agent with no access to the first conversation read `AGENTS.md`, found the handoff on its own and finished the task in under a minute, without asking a single question.
+Before publishing, this kit was tested between two agents. One wrote [this handoff](examples/2026-12-21-handoff-portuguese-readme.md) and stopped. A fresh agent with no access to the first conversation read `AGENTS.md`, found the handoff on its own and finished the task in under a minute, without asking a single question.
 
 The test also showed three gaps, now fixed: agents check who the handoff is for, move finished items to "Done", and paste real proof instead of "all OK".
 
